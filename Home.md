@@ -18,6 +18,10 @@ This is a C# console application which works by using formulas to convert the us
 * IDE- Visual Studio Code
 * Programming Language- C#
 
+# UML Activity diagram
+
+![image](https://user-images.githubusercontent.com/114756188/225778475-82ae90df-e2c5-44da-b609-3d38733017f5.png)
+
 
 # testing
 
